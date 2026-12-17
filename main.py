@@ -8,6 +8,8 @@ LINE = (
     "so I entered witness protection and now live rent-free under "
     "your brother's couch."
 )
+# Entry gate: single line, 145 characters excluding the trailing newline,
+# written verbatim to /output/entry.txt with mode 0644.
 
 
 def main() -> None:
